@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMB NIGERIA LIMITED | Official Corporate Website</title>
+  <meta name="description" content="Official website of BMB NIGERIA LIMITED (RC NO: 393502) - Building Construction, Civil/Structural Engineering, Rural Electrification, Water Resources Management & General Procurements.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-green: #006837;
+      --brand-green-dark: #004d28;
+      --brand-green-light: #009650;
+      --brand-orange: #F36F21;
+      --brand-orange-dark: #d6580f;
+      --bg-light: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --border-color: #E2E8F0;
+      --text-dark: #1E293B;
+      --text-muted: #475569;
+      --text-white: #FFFFFF;
+      --font-heading: 'Outfit', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.65;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    /* LETTERHEAD HEADER */
+    .letterhead-header {
+      background: var(--brand-green);
+      color: var(--text-white);
+      padding: 24px 0;
+      position: relative;
+      border-bottom: 6px solid var(--brand-orange);
+    }
+
+    .letterhead-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo-brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .bmb-logo-svg {
+      width: 70px;
+      height: 70px;
+      flex-shrink: 0;
+    }
+
+    .company-title-box h1 {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text-white);
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+    }
+
+    .company-rc {
+      color: #4ade80;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .contact-info-block {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      text-align: right;
+      color: rgba(255, 255, 255, 0.95);
+    }
+
+    .contact-info-block p strong {
+      color: #ffb787;
+    }
+
+    .contact-info-block a {
+      color: #4ade80;
+      font-weight: 600;
+    }
+
+    .contact-info-block a:hover {
+      text-decoration: underline;
+    }
+
+    /* STICKY NAV BAR */
+    .nav-bar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 14px 0;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--brand-green);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-orange);
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 60px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--brand-green);
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 50%;
+      height: 4px;
+      background: var(--brand-orange);
+      margin-top: 6px;
+      border-radius: 2px;
+    }
+
+    .text-content p {
+      margin-bottom: 16px;
+      color: var(--text-dark);
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    /* VISION & MISSION */
+    .vm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .vm-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-top: 5px solid var(--brand-green);
+      border-radius: 8px;
+      padding: 32px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+
+    .vm-box.mission-box {
+      border-top-color: var(--brand-orange);
+    }
+
+    .vm-box h3 {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      color: var(--brand-green-dark);
+      margin-bottom: 14px;
+    }
+
+    .mission-box h3 {
+      color: var(--brand-orange-dark);
+    }
+
+    .values-list {
+      margin-top: 16px;
+      list-style: none;
+    }
+
+    .values-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border-color);
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .values-list li::before {
+      content: '✔';
+      color: var(--brand-green);
+      font-weight: 800;
+    }
+
+    /* SERVICES GRID */
+    .services-main-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .service-category-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 28px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+
+    .service-category-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      color: var(--brand-orange-dark);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--brand-green);
+    }
+
+    .bullet-list {
+      list-style: none;
+    }
+
+    .bullet-list li {
+      padding: 6px 0;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .bullet-list li::before {
+      content: '•';
+      color: var(--brand-orange);
+      font-weight: 800;
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+
+    /* SPECIALIZED SERVICES */
+    .specialized-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .spec-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+      padding: 24px;
+    }
+
+    .spec-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      color: var(--brand-green-dark);
+      margin-bottom: 10px;
+    }
+
+    /* CAPABILITIES GRID */
+    .capabilities-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 30px;
+    }
+
+    .cap-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-left: 5px solid var(--brand-green);
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .cap-card.alt-border {
+      border-left-color: var(--brand-orange);
+    }
+
+    .cap-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      color: var(--brand-green-dark);
+      margin-bottom: 10px;
+    }
+
+    .cap-card.alt-border h3 {
+      color: var(--brand-orange-dark);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--brand-green);
+      color: var(--text-white);
+      padding: 40px 0 20px;
+      border-top: 6px solid var(--brand-orange);
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    .footer-info p {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .footer-copy {
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 20px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.8);
+    }
+
+    @media (max-width: 768px) {
+      .letterhead-flex, .vm-grid, .services-main-grid, .specialized-grid, .capabilities-grid, .footer-flex {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        text-align: left;
+      }
+      .contact-info-block {
+        text-align: left;
+      }
+      .nav-links {
+        gap: 16px;
+      }
+    }
+
+    /* FLOATING WHATSAPP BUTTON */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: #25D366;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 20px;
+      border-radius: 50px;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      font-weight: 700;
+      font-size: 0.95rem;
+      z-index: 9999;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+    }
+
+    .floating-whatsapp:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 6px 24px rgba(37, 211, 102, 0.55);
+      background-color: #20ba5a;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LETTERHEAD HEADER -->
+  <header class="letterhead-header">
+    <div class="container letterhead-flex">
+      
+      <div class="logo-brand-group">
+        <!-- BMB 4-Diamond Emblem Vector Logo -->
+        <svg class="bmb-logo-svg" viewBox="0 0 100 100">
+          <polygon points="50,5 72,27 50,49 28,27" fill="#F36F21"/>
+          <polygon points="50,51 72,73 50,95 28,73" fill="#F36F21"/>
+          <polygon points="27,28 49,50 27,72 5,50" fill="#006837"/>
+          <polygon points="73,28 95,50 73,72 51,50" fill="#006837"/>
+          <text x="22" y="56" font-family="'Outfit', sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">B</text>
+          <text x="68" y="56" font-family="'Outfit', sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">B</text>
+          <text x="42" y="56" font-family="'Outfit', sans-serif" font-weight="900" font-size="18" fill="#F36F21">M</text>
+        </svg>
+
+        <div class="company-title-box">
+          <h1>BMB NIGERIA LIMITED</h1>
+          <div class="company-rc">RC NO : 393502</div>
+        </div>
+      </div>
+
+      <div class="contact-info-block">
+        <p><strong>HQ:</strong> D 12 Ramat Road Unguwan Rimi, Kaduna.</p>
+        <p><strong>Branch:</strong> Behind Ahmad Makarfi Housing Estate Gwantu Sanga LG</p>
+        <p><strong>Phones:</strong> <a href="https://wa.me/2348033776726" target="_blank" rel="noopener" style="color: #25D366; font-weight: 700; text-decoration: underline;">💬 WhatsApp: 08033776726</a> | <a href="tel:08065992363">08065992363</a> | <a href="tel:08025238587">08025238587</a></p>
+        <p><strong>Email:</strong> <a href="mailto:bmbniqltd@gmail.com">bmbniqltd@gmail.com</a> / <a href="mailto:bawabmb@gmail.com">bawabmb@gmail.com</a></p>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="nav-bar">
+    <div class="container">
+      <ul class="nav-links">
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#vision-mission">Vision & Mission</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#specialized">Specialized Services</a></li>
+        <li><a href="#capabilities">Operational Capabilities</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SECTION 1: INTRODUCTION -->
+  <section class="section" id="introduction">
+    <div class="container">
+      <h2 class="section-title">&lt;&lt;&lt; INTRODUCTION &gt;&gt;&gt;</h2>
+      <div class="text-content">
+        <p>
+          <strong>B.M.B NIGERIA LIMITED</strong> is a wholly indigenous company registered with Corporate Affairs Commission in <strong>October, 2000</strong>.
+        </p>
+        <p>
+          The company has grown in leaps and bounds into one of the leading names in Constructions of Building, Renovations, Rural and Street Electrification, Roads Constructions, Drainage, Curvets, Bridges, VIP's specialized projects ground equipment and support Civil/Structural Engineering, Investment Promotion/consultancy, Oil and Gas services, Office Equipment Furniture, supplies of Hospital Equipment Generators, and General contracts. The growth of the company is not farfetched from our complete solution approach to our client's needs and requirements. Renowned for excellent practices in fulfilling our promises, broad capital base, best and most efficient facilities and processes coupled with a goal oriented management structure.
+        </p>
+        <p>
+          <strong>B.M.B NIGERIA LIMITED</strong> is positioned to continue to lead the industry. With a record of delivering the best practices in any job offered to us, the company enjoys the partnership support and confidence of other major players. Mainstreaming the best values and practices, the company has the capacity to deliver anywhere within the country.
+        </p>
+        <p>
+          <strong>B.M.B NIGERIA LIMITED</strong> has experience in the Building Construction, Civil Engineering, General Contracts and Supplies. The company has experience over years and completely different approach and attitude, we have had the privilege to collaborate with worldwide tested and reputable foreign technical partners in all our areas of operations in Nigeria and also we have had the same privilege of rendering tested and acclaimed services both the public and private sector. We are thus aptly positioned to render different services with superior value in the following specialization.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: VISION & MISSION -->
+  <section class="section section-alt" id="vision-mission">
+    <div class="container">
+      
+      <div class="vm-grid">
+        <div class="vm-box">
+          <h3>&lt;&lt;&lt; VISION &gt;&gt;&gt;</h3>
+          <p style="font-size: 1.02rem; color: var(--text-dark); line-height: 1.7;">
+            To become the leading Civil/Structural, Building, Rural Electrification, Total Construction, Suppliers, Manufacturers, Interior and Exterior Decoration Promotion Company in the market we serve through hard work as well as provision of the best and most competitive services.
+          </p>
+        </div>
+
+        <div class="vm-box mission-box">
+          <h3>&lt;&lt;&lt; MISSION &gt;&gt;&gt;</h3>
+          <p style="font-size: 1.02rem; color: var(--text-dark); line-height: 1.7;">
+            To employ the best of hands, technology and processes in providing value added service in our operational areas for maximum profitability and return to all our stakeholders.
+          </p>
+          <ul class="values-list">
+            <li>Efficient and dedicated management structure</li>
+            <li>Customer and service oriented company policy</li>
+            <li>Professional and committed manpower resources</li>
+            <li>Latest technology and processes approach</li>
+            <li>Integrity, honesty and accountability</li>
+            <li>Dependable partners.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3: OUR SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">&lt;&lt;&lt; OUR SERVICES &gt;&gt;&gt;</h2>
+      
+      <div class="text-content" style="margin-bottom: 24px;">
+        <p>
+          With our highly efficient Management team, effective operation process and Technology, coupled with an extensive partnership network, <strong>B.M.B NIGERIA LIMITED</strong> serves our operational market through excellent delivery of contractual agreements. We work with some of the world's most visionary, groundbreaking engineers, business administrators and International marketers in actualizing the objectives of our clients. As part of our culture, we are apt to realize owners' dreams in view of schedules and budgets and we have the capacity to deliver any size of job.
+        </p>
+      </div>
+
+      <div class="services-main-grid">
+        
+        <div class="service-category-card">
+          <h3>STRUCTURAL ENGINEERING</h3>
+          <ul class="bullet-list">
+            <li>Building of all kinds and types and Landscaping.</li>
+            <li>Residential Buildings</li>
+            <li>Commercial Buildings</li>
+            <li>Industrial Buildings</li>
+            <li>Public Building for Schools, Hospitals</li>
+            <li>V.I.P Toilets</li>
+          </ul>
+        </div>
+
+        <div class="service-category-card">
+          <h3>CIVIL ENGINEERING</h3>
+          <ul class="bullet-list">
+            <li>Road maintenance services</li>
+            <li>Road Construction Maintenance/Renovations</li>
+            <li>Construction of Bridges and Curvets</li>
+            <li>Land Drainage</li>
+            <li>Drilling of Boreholes</li>
+            <li>Water Supply and Water Treatment</li>
+            <li>Motorized Panel Boreholes</li>
+            <li>Erosion Control</li>
+          </ul>
+        </div>
+
+        <div class="service-category-card">
+          <h3>ELECTRIFICATION</h3>
+          <ul class="bullet-list">
+            <li>Rural Electrification</li>
+            <li>Street Lighting</li>
+            <li>House and Commercial Electric/Wiring</li>
+            <li>Re-wiring of Motor and Panels</li>
+            <li>Solar Energy Electrification</li>
+          </ul>
+        </div>
+
+        <div class="service-category-card">
+          <h3>PROCUREMENTS & LEASING</h3>
+          <ul class="bullet-list">
+            <li>Procurements</li>
+            <li>Leasing and Hiring of equipments and Tractors</li>
+            <li>General Supplies of generators and Hospital Equipments</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 4: SPECIALIZED SERVICES -->
+  <section class="section section-alt" id="specialized">
+    <div class="container">
+      <h2 class="section-title">SPECIALIZED SERVICES</h2>
+
+      <div class="specialized-grid">
+        
+        <div class="spec-card">
+          <h3>About Solar Electric</h3>
+          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 10px;">
+            Solar power is a renewable, alternative energy. Solar cells are semiconductor devices which convert sunlight into direct current (DC) electricity. Also known as photovoltaics (PV) these cells can power electrical loads such as charging batteries, operating motors and any number of electrical loads.
+          </p>
+          <p style="font-size: 0.95rem; color: var(--text-muted);">
+            Solar electric systems are self-contained as they are independent of the utility grid. Your electricity will continue to run even if the grid power fails. Solar power is non-polluting, requires little or no maintenance, is easily installed and environmentally friendly.
+          </p>
+        </div>
+
+        <div class="spec-card">
+          <h3>BOREHOLES DRILLING & WATER RESOURCES MANAGEMENT SERVICES</h3>
+          <p style="font-size: 0.95rem; color: var(--text-muted);">
+            Our company renders a universal quality and acceptable services in the area of water resources and environmental services ranging from geophysical/hydro geological services to its final stage of provision of pure, useable and acceptable water for all possible applications.
+          </p>
+        </div>
+
+        <div class="spec-card">
+          <h3>WATER TREATMENT PLANTS</h3>
+          <p style="font-size: 0.95rem; color: var(--text-muted);">
+            In this area of high specialization, the company operates in association with some reputable water treatment firms.
+          </p>
+        </div>
+
+        <div class="spec-card">
+          <h3>FABRICATION & CONSULTANCY</h3>
+          <ul class="bullet-list" style="margin-bottom: 10px;">
+            <li>Pipelining and Maintenance</li>
+            <li>Investment Promotion, Services and Consultancy</li>
+          </ul>
+          <p style="font-size: 0.95rem; color: var(--text-muted);">
+            For the design, fabrication/assembly and installation of the finished water treatment units for small schemes. For larger schemes, we design, contract and install easy maintain slow sand filtration plants as may be required.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 5: OPERATIONAL CAPABILITIES -->
+  <section class="section" id="capabilities">
+    <div class="container">
+      <h2 class="section-title">OPERATIONAL CAPABILITIES & STRATEGY</h2>
+
+      <div class="capabilities-grid">
+        
+        <div class="cap-card">
+          <h3>HOLISTIC APPROACH</h3>
+          <p style="font-size: 0.98rem; color: var(--text-muted);">
+            Success in our operational areas is better assured when approached holistically with thorough integration of all the technical stages and process involved. We do not only employ the best hands to do the job, we partner with specialized service providers along the different stages and processes of job delivery in providing value added services to our clients.
+          </p>
+        </div>
+
+        <div class="cap-card alt-border">
+          <h3>TECHNICAL CAPABILITY</h3>
+          <p style="font-size: 0.98rem; color: var(--text-muted);">
+            The company prides itself in the individual intellectual skills competence, know-how and diversity of experience of our team of talented and versatile young men and women whose drive is <strong>'Performance to Satisfaction'</strong>. Since inception, the company has been able to complete with the big named in the industry and have performed creditably to the satisfaction and admiration of our clients.
+          </p>
+        </div>
+
+        <div class="cap-card alt-border">
+          <h3>OUR STRATEGY</h3>
+          <p style="font-size: 0.98rem; color: var(--text-muted);">
+            <strong>B.M.B NIGERIA LIMITED</strong> approaches operational sectors with a win-win approach for clients. Part of our strategy is our extensive and flexible financial base, which allows us to embark on more than one project at a time, handle turnkey projects and work anywhere within the country, without compromising our high standard.
+          </p>
+        </div>
+
+        <div class="cap-card">
+          <h3>TECHNOLOGY</h3>
+          <p style="font-size: 0.98rem; color: var(--text-muted);">
+            The ability to do a thing and do it again is one quality every prospective client looks out for. In <strong>B.M.B NIGERIA LIMITED</strong>, we know that it takes more than a coincidence to do It again. One reason why we have been able to sustain a culture of success, while staying ahead of the competition, is in acquiring and applying latest process technology and vehicular supports in providing holistic solution. We set the process with our technology while other things naturally fall in place.
+          </p>
+        </div>
+
+        <div class="cap-card">
+          <h3>TEAM EFFORT</h3>
+          <p style="font-size: 0.98rem; color: var(--text-muted);">
+            The secret of every organization lies with team effort hence we are bent on building one of the most dependable and committed team to do your jobs. Our strength that we appreciate the relationship between job satisfaction and productivity output and so endeavors to put our employees at the center of company policy.
+          </p>
+        </div>
+
+        <div class="cap-card alt-border">
+          <h3>DEPENDABLE PARTNERS</h3>
+          <p style="font-size: 0.98rem; color: var(--text-muted);">
+            Our operational areas are dynamic and fast growing. We keep abreast with development and newest innovation on the block by checking up with leading partners and players in the industry. Going by our lofty position in the industry and the trust we have inspired in our partners, we can draw manpower resources and technical support where necessary for the most complex engineering feat.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-flex">
+        
+        <div>
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #FFFFFF; margin-bottom: 8px;">BMB NIGERIA LIMITED</h3>
+          <p>RC NO : 393502 | Registered October, 2000</p>
+          <p>Wholly Indigenous Building, Civil/Structural Engineering & General Supplies Company</p>
+        </div>
+
+        <div class="footer-info">
+          <p><strong>HQ:</strong> D 12 Ramat Road Unguwan Rimi, Kaduna.</p>
+          <p><strong>Branch:</strong> Behind Ahmad Makarfi Housing Estate Gwantu Sanga LG</p>
+          <p><strong>Phones:</strong> <a href="https://wa.me/2348033776726" target="_blank" rel="noopener" style="color: #25D366; font-weight: 700; text-decoration: underline;">💬 WhatsApp: 08033776726</a> | <a href="tel:08065992363" style="color: #ffffff;">08065992363</a> | <a href="tel:08025238587" style="color: #ffffff;">08025238587</a></p>
+          <p><strong>Email:</strong> bmbniqltd@gmail.com / bawabmb@gmail.com</p>
+        </div>
+
+      </div>
+
+      <div class="footer-copy">
+        &copy; BMB NIGERIA LIMITED. All Rights Reserved. Drive: "Performance to Satisfaction".
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/2348033776726" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp with BMB Nigeria Limited">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#FFFFFF">
+      <path d="M16 2a13.9 13.9 0 0 0-12 20.9L2 30l7.3-1.9A13.9 13.9 0 1 0 16 2zm7.9 19.6c-.3.9-1.8 1.7-2.5 1.8-.7.1-1.6.2-5.3-1.3-4.5-1.9-7.4-6.4-7.6-6.7-.2-.3-1.8-2.4-1.8-4.6 0-2.2 1.1-3.3 1.6-3.8.4-.4 1-.6 1.4-.6.2 0 .4 0 .6.1.4.1.7.1.9.7.3.7 1 2.5 1.1 2.7.1.2.1.4 0 .6-.1.2-.2.4-.4.6-.2.2-.4.4-.2.8.5 1 1.7 2.6 3.1 3.8 1.8 1.6 3.3 2.1 3.8 2.3.4.2.7.1.9-.2.3-.3.9-1.1 1.2-1.5.3-.4.6-.3 1 0 .4.2 2.4 1.1 2.8 1.3.4.2.7.3.8.5.1.3 0 1.4-.3 2.3z"/>
+    </svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+</body>
+</html>
